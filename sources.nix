@@ -15,24 +15,24 @@
 # Only platforms with a published .tar.xz are listed (the manifest also ships
 # .deb/.rpm/.zip artifacts, which are not useful as a Nix source).
 {
-  version = "0.3.88";
+  version = "0.3.89";
 
   artifacts = {
     "x86_64-linux" = {
       triple = "x86_64-unknown-linux-gnu";
-      sha256 = "56480f8d676707ee711d78f78dae6659ffa585f3c2ec3298e660d9f51e396b11";
+      sha256 = "ade85ee7d8de61b64df9298cedb28a74169e424116f0205e93e9668697af69ea";
     };
     "aarch64-linux" = {
       triple = "aarch64-unknown-linux-gnu";
-      sha256 = "472bfea2ec6d3a733ec365c6b871927d80f019ac7139b7e8e7d1645030aad86b";
+      sha256 = "ed61bb59d9ae0cafd7579f23e57347175e817fdb79f850b1f092416e30b45de9";
     };
     "aarch64-darwin" = {
       triple = "aarch64-apple-darwin";
-      sha256 = "5138531883fb9112e3ea20890d82d59189973322fff65af2ca68091931e63b33";
+      sha256 = "922f659a093c5be4097befcf712622e0bbbfc54a48634e69956b357e13a8276b";
     };
     "x86_64-darwin" = {
       triple = "x86_64-apple-darwin";
-      sha256 = "3cd36ed2fb0f7345c064bd3b1d5d2392cc0140cf3e64912dde925d24ff100c93";
+      sha256 = "38498696aee3203731aa1136e54b50de60d2a329629491a3ec9400556b7f6575";
     };
   };
 }
